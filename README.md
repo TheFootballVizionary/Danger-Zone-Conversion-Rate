@@ -40,8 +40,6 @@ Using the StatsBomb 120 x 80 coordinate system:
 | Width | 20 yards |
 | Nominal Area | 360 square yards |
 
-![Danger Zone Spatial Framework](visualisations/DZCR_01_Danger_Zone_Spatial_Methodology.png)
-
 ## Metric Development
 
 ### Danger Zone Conversion Rate (DZCR)
@@ -107,8 +105,6 @@ The visualisation incorporates:
 - Shot marker sizes scaled according to expected goals.
 - Observed and expected Danger Zone conversion rates.
 - Conversion overperformance relative to chance quality.
-
-![Harry Kane Danger Zone Shot Map](visualisations/Harry_Kane_Danger_Zone_Conversion_Rate_PL_2015_16.png)
 
 ## Methodological Limitations
 
